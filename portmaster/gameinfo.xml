@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Neighbours From Hell.sh</path>
+    <name>Neighbours from Hell</name>
+    <desc>Fan port of the PSP homebrew version of the prank game. Sneak around the house and play tricks on the grumpy neighbour. Game data is not included, see the README.</desc>
+    <releasedate>20260101T000000</releasedate>
+    <developer>THQ Nordic / PSP homebrew authors</developer>
+    <publisher>THQ Nordic</publisher>
+    <genre>Puzzle</genre>
+    <image>./neighboursfromhell/cover.png</image>
+  </game>
+</gameList>

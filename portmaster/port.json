@@ -1,0 +1,28 @@
+{
+    "version": 2,
+    "name": "neighboursfromhell.zip",
+    "items": [
+        "Neighbours From Hell.sh",
+        "neighboursfromhell"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "Neighbours from Hell",
+        "desc": "Fan port of the PSP homebrew of the prank game. Sneak around the house and play tricks on the grumpy neighbour.",
+        "inst": "Game data is NOT included. On a PC run tools/prepare_assets.py on the PSP release NFH_PSP_v0_2_2.zip and copy the resulting assets_thq, assets_my and data folders into ports/neighboursfromhell/. See README.",
+        "genres": [
+            "puzzle",
+            "adventure"
+        ],
+        "porter": [
+            "YOUR_NAME"
+        ],
+        "image": {},
+        "rtr": false,
+        "runtime": null,
+        "reqs": [],
+        "arch": [
+            "aarch64"
+        ]
+    }
+}
