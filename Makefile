@@ -25,7 +25,7 @@ EXTRA_CFLAGS ?=
 EXTRA_LIBS   ?=
 
 OPT      ?= -O2
-CFLAGS   += -std=gnu11 $(OPT) -g -Wall -Wno-trigraphs -Wno-unused-result \
+CFLAGS   += -std=gnu2x $(OPT) -g -Wall -Wno-trigraphs -Wno-unused-result \
             -Isrc $(SDL_CFLAGS) $(FT_CFLAGS) $(EXTRA_CFLAGS) -ffunction-sections -fdata-sections
 LDFLAGS  += -Wl,--gc-sections
 LDLIBS   += $(SDL_LIBS) $(FT_LIBS) -lm $(EXTRA_LIBS)
